@@ -1,8 +1,37 @@
-# LMS Project
+# 📚 Learning Management System (LMS)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.9.
+This project was developed using **Angular CLI** and is designed to manage online learning activities such as courses, users, and educational content.
 
-## Development server
+---
+
+## 📌 Description
+
+The Learning Management System (LMS) is a web-based application that allows users to register, log in, access courses, and manage learning materials. It provides an efficient platform for both students and administrators to handle educational processes.
+
+---
+
+## 🚀 Features
+
+* 👤 User Registration & Login
+* 📖 Course Management
+* 📂 Content Upload & Access
+* 🔐 Authentication System
+* 📊 User-friendly Interface
+
+---
+
+## 🛠️ Technologies Used
+
+* Angular
+* TypeScript
+* HTML
+* CSS
+* JavaScript
+* SQL (for backend/database if used)
+
+---
+
+## ⚙️ Development Server
 
 To start a local development server, run:
 
@@ -10,50 +39,72 @@ To start a local development server, run:
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Then open your browser and navigate to:
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```
+http://localhost:4200/
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+The application will automatically reload when you modify source files.
 
-```bash
-ng generate --help
-```
+---
 
-## Building
+## 🏗️ Build
 
-To build the project run:
+To build the project, run:
 
 ```bash
 ng build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+The build artifacts will be stored in the `dist/` directory.
 
-## Running unit tests
+---
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+## 🧪 Running Tests
+
+To execute unit tests:
 
 ```bash
 ng test
 ```
 
-## Running end-to-end tests
+---
 
-For end-to-end (e2e) testing, run:
+## 🔧 Code Scaffolding
+
+To generate a new component:
 
 ```bash
-ng e2e
+ng generate component component-name
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+For more options:
 
-## Additional Resources
+```bash
+ng generate --help
+```
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+---
+
+## 📷 Screenshots
+
+(Add your project screenshots here)
+
+---
+
+## 🎯 Future Enhancements
+
+* Add video lectures
+* Improve UI/UX design
+* Add admin dashboard
+* Implement advanced security features
+
+---
+
+## 👩‍💻 Author
+
+**Mannela Rajeswari**
+📧 [manneelaraji@gmail.com](mailto:manneelaraji@gmail.com)
+
+---
