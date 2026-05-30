@@ -87,12 +87,6 @@ ng generate --help
 
 ---
 
-## 📷 Screenshots
-
-(Add your project screenshots here)
-
----
-
 ## 🎯 Future Enhancements
 
 * Add video lectures
